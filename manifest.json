@@ -1,10 +1,10 @@
 {
-  "name": "FLORA · Café & Crepas POS v4.0",
+  "name": "FLORA · Café & Crepas POS v5.0",
   "short_name": "FLORA POS",
   "start_url": "./pos.html",
   "display": "standalone",
   "background_color": "#1b4332",
   "theme_color": "#1b4332",
   "lang": "es-MX",
-  "description": "Sistema POS v4.0, KDS, Monedero Pétalos, Alianza Lumine Studio y Excel Vivo de FLORA · Café & Crepas (Huichapan, Hgo.)"
+  "description": "Sistema POS v5.0, KDS, Monedero Pétalos, Alianza Lumine Studio y Excel Vivo de FLORA · Café & Crepas (Huichapan, Hgo.)"
 }
